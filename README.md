@@ -27,11 +27,11 @@ I work in equity research and build AI and data systems around problems I encoun
 
 ## ⭐ Selected Work
 
-### 📊 [vnibb](https://github.com/Kohnnn/vnibb)
+### 📊 vnibb
 
 Vietnam-first equity research platform combining financial data, research workflows, a multi-widget dashboard, and database MCP integration.
 
-**[Code](https://github.com/Kohnnn/vnibb)** · **[Live Demo](https://vnibb-web.vercel.app/dashboard)**
+**[Live Demo](https://vnibb-web.vercel.app/dashboard)** · **[Web](https://github.com/Kohnnn/vnibb-web)** · **[API](https://github.com/Kohnnn/vnibb-api)** · **[Widgets](https://github.com/Kohnnn/vnibb-widgets)**
 
 ---
 
@@ -39,62 +39,42 @@ Vietnam-first equity research platform combining financial data, research workfl
 
 Domain-specific model adaptation for institutional financial research, built with [Huy X. Dang](https://github.com/huyxdang). The experiment achieved an **85% evaluation win rate** in the AutoScientist Challenge.
 
-**[Experiment Dataset](https://huggingface.co/datasets/huyxdang/adaption-final-final)** · **[Write-up](https://adaptions-writeup.vercel.app/)** · **[Fine-tuned Model](https://huggingface.co/Mikkkkoooo/adaption_adapt_market_analysis)**
+**[Write-up](https://adaptions-writeup.vercel.app/)** · **[Experiment Dataset](https://huggingface.co/datasets/huyxdang/adaption-final-final)** · **[Fine-Tuning Stack](https://github.com/Kohnnn/model-finetune)** · *(private weights)*
 
 ---
 
-### 🌱 [keith-digital-garden](https://github.com/Kohnnn/keith-digital-garden)
+### 🎮 [Gampo](https://github.com/Kohnnn/gampo)
 
-An Obsidian-native knowledge system combining notes, graph structure, and vectorless retrieval into a browsable research garden.
+Educational probability simulator for casino and sportsbook mechanics, built for interactive inspection of odds, variance, and expected value.
 
-**[Code](https://github.com/Kohnnn/keith-digital-garden)** · **[Live Demo](https://kohnnn.github.io/keith-digital-garden/)**
-
----
-
-### 💡 [interactive-explanation](https://github.com/Kohnnn/interactive-explanation)
-
-Reusable interactive explainers for making complex systems easier to inspect and understand.
-
-**[Code](https://github.com/Kohnnn/interactive-explanation)** · **[Mechanical Watch](https://kohnnn.github.io/interactive-explanation/mechanical-watch/)**
+**[Code](https://github.com/Kohnnn/gampo)** · **[Live Demo](https://gampo-educational-simulator.netlify.app/)**
 
 ---
 
-## 🧭 Experiments Across Domains
+### 🏎️ [f1-racing](https://github.com/Kohnnn/f1-racing)
 
-<details>
-<summary><b>More things I've built</b></summary>
+F1 telemetry analysis and computational fluid dynamics simulation exploring aerodynamics and race-data visualization.
 
-<br>
+**[Code](https://github.com/Kohnnn/f1-racing)** · **[Live Demo](https://f1-demo.netlify.app/)**
 
-### AI & Research Systems
+---
 
-* 🤖 **[model-finetune](https://github.com/Kohnnn/model-finetune)**
-  Fine-tune Qwen 3.5 and Gemma 4 on private data and serve GGUF models locally.
-  **[Model](https://huggingface.co/Mikkkkoooo/qwen35-4b-private-analyst-full-corpus)**
+## 🧭 Systems, Tooling & Experiments
 
-* 🧠 **[agent-swarm-pack](https://github.com/Kohnnn/agent-swarm-pack)**
-  Compact multi-agent workflow and orchestration experiments.
+### AI, Compute & Systems
 
-### Knowledge & Information Systems
+* 🤖 **[model-finetune](https://github.com/Kohnnn/model-finetune)** — Local financial research fine-tuning stack for Qwen 3.5 and Gemma 4 with GGUF serving *(private weights)*.
+* 🔍 **[skill-audit](https://github.com/Kitkitkittt/skill-audit)** — Audit, grill, and prune agent skills by measuring prompt token overhead, shadowed/orphaned skills, and with/without ablations.
+* 🧩 **[heterogeneous-compute-fabric](https://github.com/Kitkitkittt/heterogeneous-compute-fabric)** — Heterogeneous compute fabric architecture and portable operator tooling.
+* ⚡ **[kaggle-tpu-lab](https://github.com/Kitkitkittt/kaggle-tpu-lab)** — Open-weight LLM inference and experiments on Kaggle TPU v5e-8 and dual T4 GPUs.
+* 🛠️ **[nv-uefi-unlocker](https://github.com/Kitkitkittt/nv-uefi-unlocker)** — Pre-driver UEFI NVIDIA GPU unlocker experiments in Rust.
+* 📡 **[service-status](https://github.com/Kitkitkittt/service-status)** — Public uptime monitor and status page (**[Live Status](https://kitkitkittt.github.io/service-status)**).
+* 🧠 **[agent-swarm-pack](https://github.com/Kohnnn/agent-swarm-pack)** — Compact multi-agent workflow and orchestration experiments.
 
-* ⚖️ **[V-Legal](https://github.com/Kohnnn/V-Legal)**
-  Vietnamese legal archive with vectorless retrieval, citation graphs, briefs, and cross-references.
+### Knowledge & Interactive Labs
 
-### Interactive & Computational Experiments
-
-* 🏎️ **[f1-racing](https://github.com/Kohnnn/f1-racing)**
-  F1 telemetry analysis and computational fluid dynamics simulation.
-  **[Live Demo](https://f1-demo.netlify.app/)**
-
-* 🎮 **[Gampo](https://github.com/Kohnnn/gampo)**
-  Educational probability simulator for casino and sportsbook mechanics.
-  **[Live Demo](https://gampo-educational-simulator.netlify.app/)**
-
-* 🎹 **[Chords-Lab](https://github.com/Kitkitkittt/chords-lab)**
-  Interactive music-theory lab for exploring chords, progressions, and harmony.
-  **[Live Demo](https://chords-lab-app.netlify.app/)**
-
-</details>
+* ⚖️ **[V-Legal](https://github.com/Kohnnn/V-Legal)** — Vietnamese legal archive with vectorless retrieval, citation graphs, briefs, and cross-references.
+* 🎹 **Chords-Lab** *(private)* — Interactive music-theory lab for exploring chords, progressions, and harmony (**[Live Demo](https://chords-lab-app.netlify.app/)**).
 
 ---
 
@@ -104,9 +84,6 @@ Reusable interactive explainers for making complex systems easier to inspect and
 <summary><b>Archived / deprecated experiments</b></summary>
 
 <br>
-
-* 📸 **[gapsnap](https://github.com/Kohnnn/gapsnap)**
-  Gap-analysis snapshots at a glance.
 
 * 🔀 **[sankeydrawer](https://github.com/Kohnnn/sankeydrawer)**
   Interactive Sankey flow-diagram builder and exporter.
